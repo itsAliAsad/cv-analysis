@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+
+# Pipeline output — do not commit product data
+output/*.csv
+output/.checkpoint.json
+
+# Temporary resized images
+_resized_*
+
+# AWS credentials — never commit
+.aws/
+
+# Terminal Paste Image folder
+.cp-images/
